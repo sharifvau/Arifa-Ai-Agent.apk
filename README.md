@@ -33,7 +33,7 @@ Your Personal AI Assistant – Built by Emon
 | APK downloads (all GitHub Releases) | 5 |
 | Latest APK release | v2.1 · 5 downloads |
 | Traffic data updated (UTC) | 2026-11-27T13:10:51Z |
-| Stats refreshed (UTC) | 2026-12-04T03:07:39Z |
+| Stats refreshed (UTC) | 2026-12-05T10:38:27Z |
 <!-- REPO_STATS_END -->
 
 Views and clones come from GitHub's rolling 14-day traffic data. APK downloads count GitHub Release asset downloads, not unique people. To enable view and clone counts, create a fine-grained personal access token for this repository with **Administration: read-only** permission, then save it in **Settings → Secrets and variables → Actions** as `TRAFFIC_TOKEN`. The workflow runs daily, after a release is published, or manually from the Actions tab.
