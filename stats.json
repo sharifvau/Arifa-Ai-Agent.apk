@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:47:00Z",
+  "updated_at": "2026-12-25T08:57:11Z",
   "traffic_updated_at": "2026-11-27T13:10:51Z",
   "traffic_window_days": 14,
   "traffic": {
@@ -158,17 +158,17 @@
   },
   "apk_downloads": {
     "count_type": "GitHub Release APK asset downloads; not unique people",
-    "total": 6,
+    "total": 8,
     "releases": [
       {
         "tag": "v2.1",
         "name": "ARIFA AI Agent v2.1",
         "published_at": "2026-11-27T13:11:26Z",
-        "downloads": 6,
+        "downloads": 8,
         "assets": [
           {
             "name": "Arifa-Ai-Agent.apk",
-            "downloads": 6,
+            "downloads": 8,
             "size_bytes": 65661402,
             "url": "https://github.com/sharifvau/Arifa-Ai-Agent.apk/releases/download/v2.1/Arifa-Ai-Agent.apk"
           }
